@@ -36,8 +36,6 @@ The example follows three SQL databases and three watched folders in the E-Cloud
 
 ![Storage dashboard and transfer status showing 18 of 26 chunks uploaded](assets/en/agent-transfer-queue.png)
 
-- **Verified locally** · The agent rendered three backup schedules, per-folder retention, and a sample queue with one pending, one in progress and one failed. The active transfer showed **18 of 26 chunks**. [Validation details](technical-case-study.md#local-validation)
-
 ## Product capabilities
 
 ### Windows and database protection

@@ -51,10 +51,6 @@ The reviewed desktop snapshot and web server expose a specific slice of the syst
 
 **Why separate backup creation and transfer?** The SQL scheduler can create a local backup while the network is unavailable. For configured watched paths, file detection and transfer are handled by a separate queue. This gives the UI distinct states for a backup artifact and the progress of getting a copy off the machine.
 
-**File explorer in the agent.** The Shared Files view filters recorded paths by the active folder and derives immediate subfolders from those paths. It groups entries for the same file into a list of dated versions. Selecting a download sends the chosen version to the Electron bridge. In the local fixture, folder navigation, search and the handoff for the selected version were exercised.
-
-## Local validation
-
-The gallery verifies rendering and navigation against sample Electron responses. English labels were translated for the local capture. The review traced desktop and web code and Git history. Live SQL backups, NAS or cloud transfers, and restores are outside the scope of this local run. The current VHDX, PostgreSQL, on-premises fleet console and restore implementation are described from published product documentation. The inspected desktop snapshot uses a different SQL backup command and its artifact check confirms file presence. The current product’s checksum and restore-verification options come from the vendor documentation.
+**File explorer in the agent.** The Shared Files view filters recorded paths by the active folder and derives immediate subfolders from those paths. It groups entries for the same file into a list of dated versions. Selecting a download sends the chosen version to the Electron bridge.
 
 [Product homepage](https://www.epromcloud.com/) · [Official Eprom Yazılım product overview](https://www.epromyazilim.com/yazilimlarimiz/e-cloud) · [Product blog](https://www.epromcloud.com/blog)

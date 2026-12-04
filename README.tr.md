@@ -36,8 +36,6 @@ E-Cloud, Windows sunucularını, iş istasyonlarını ve iş verilerini korur. W
 
 ![Depolama ve aktarım panelinde 26 parçadan 18’inin tamamlandığı örnek](assets/agent-transfer-queue.png)
 
-- **Yerelde doğrulananlar** · Üç yedekleme planı, klasörlere özel sürüm sınırları ve bir bekleyen, bir süren, bir başarısız iş içeren örnek kuyruk arayüzde görüntülendi. Aktif iş **26 parçadan 18’inin** tamamlandığını gösterdi. [Doğrulama ayrıntıları](technical-case-study.tr.md#yerel-doğrulama)
-
 ## Ürün özellikleri
 
 ### Windows ve veritabanı yedekleme

@@ -50,12 +50,6 @@ flowchart LR
 
 **Yedek üretimi ve aktarım neden ayrı?** Zamanlayıcı yerel yedek dosyasını oluşturur. İzlenen konumlarda aktarım kuyruğu, dosyanın uygun olduğunda gönderilmesini takip eder. Bu sayede operatör dosyanın cihazda oluşturulduğunu ve aktarımın hangi aşamada olduğunu ayrı ayrı görebilir.
 
-**Ajanın dosya gezgini.** Paylaşılanlar görünümü, kayıtlı dosya yollarını açık klasöre göre süzer ve bir alt seviyedeki klasörleri bu yollardan çıkarır. Aynı dosyaya ait kayıtlar tarihli sürümler olarak bir araya getirilir. İndirme seçildiğinde o sürümün bilgisi Electron köprüsüne iletilir. Yerel denemede klasörler arası geçiş, arama ve seçilen sürümün indirme isteği doğrulandı.
-
-## Yerel doğrulama
-
-- **Arayüz** · E-Cloud Agent 1.2.4’ün yerel React derlemesi, örnek Electron mesajlarıyla tarayıcıda çalıştırıldı. Zamanlama listesi, klasör sürümleri, kapasite ve 18/26 parça ilerlemesi kontrol edildi.
-- **Görseller** · Aynı senaryo ve kadraj, Türkçe ve İngilizce olarak çekim ortamında yerelleştirildi. İngilizce etiketler portföy çekimi içindir.
-- **Doğrulama sınırı** · Canlı veritabanı yedekleme, NAS veya bulut aktarımı ve geri yükleme bu yerel koşunun kapsamı dışındaydı. VHDX, PostgreSQL, merkezi konsol ve sihirbazın güncel yetenekleri ürün dokümantasyonuna dayanıyor.
+**Ajanın dosya gezgini.** Paylaşılanlar görünümü, kayıtlı dosya yollarını açık klasöre göre süzer ve bir alt seviyedeki klasörleri bu yollardan çıkarır. Aynı dosyaya ait kayıtlar tarihli sürümler olarak bir araya getirilir. İndirme seçildiğinde o sürümün bilgisi Electron köprüsüne iletilir.
 
 [Ürün sitesi](https://www.epromcloud.com/) · [Eprom Yazılım ürün sayfası](https://www.epromyazilim.com/yazilimlarimiz/e-cloud)
